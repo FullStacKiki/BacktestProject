@@ -79,7 +79,7 @@ int main() {
     double today_price = data[j].close;
     double yesterday_price = data[j - 1].close;
 
-    // checking weather the market has a bullish or bearish trend
+    // checking whether the market has a bullish or bearish trend
     if (yesterday_price < yesterday_sma && today_sma < today_price &&
         position == 0) {
       pTheory = data[j].close; // saving bullish trend stock closing value
